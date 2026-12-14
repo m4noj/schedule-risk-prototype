@@ -1,8 +1,8 @@
-# NirmanNet — Synthetic Construction Schedule Risk Demo
+# Construction Schedule-Risk Demo
 
-NirmanNet is an educational research prototype for exploring probabilistic completion-time estimation on a simplified multi-tower activity network. It combines a directed acyclic graph (DAG), Critical Path Method (CPM), Monte Carlo simulation and quantile-regression models.
+This (NirmanNet) is an educational research prototype for exploring probabilistic completion-time estimation on a simplified multi-tower activity network. It combines a directed acyclic graph (DAG), Critical Path Method (CPM), Monte Carlo simulation and quantile-regression models.
 
-> **Important:** This repository uses only generated synthetic scenarios. Its numerical results measure how well a fitted surrogate approximates the included simulator. They are not evidence of accuracy on real construction projects and must not be used for contractual, safety-critical or operational scheduling decisions.
+> **Important:** This repository uses only generated informed synthetic scenarios. Its numerical results measure how well a fitted surrogate approximates the included simulator. They are not evidence of accuracy on real construction projects and must not be used for contractual, safety-critical or operational scheduling decisions.
 
 ## What the demo does
 
