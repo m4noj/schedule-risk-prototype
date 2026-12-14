@@ -20,7 +20,7 @@ All durations, project sizes, worker metadata and uncertainty multipliers are ge
 
 See [`data/DATA_CARD.md`](data/DATA_CARD.md) for the complete data-generation specification and [`MODEL_CARD.md`](MODEL_CARD.md) for intended use and limitations.
 
-## Quick start (Linux / Debian)
+## Quick start
 
 Python 3.11–3.13 is recommended. Run from the repository root:
 
