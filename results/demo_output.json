@@ -1,0 +1,22 @@
+{
+  "schema_version": "public-demo-1.0",
+  "activities": 38,
+  "edges": 63,
+  "cpm_core_network_days": 32.0,
+  "quantiles_days": {
+    "P10": 30.29,
+    "P20": 31.22,
+    "P30": 31.92,
+    "P40": 32.57,
+    "P50": 33.22,
+    "P60": 33.88,
+    "P70": 34.51,
+    "P80": 35.26,
+    "P90": 36.16
+  },
+  "deadline_days": 34.0,
+  "deadline_probability_estimate": 0.6000000000000001,
+  "deadline_probability_note": "Approximate inverse interpolation; rounded to nearest five percentage points.",
+  "model": "Ridge_empirical_quantile",
+  "warning": "Synthetic simulator-emulation estimate for the core network only; no validation against completed real projects."
+}

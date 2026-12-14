@@ -1,0 +1,2591 @@
+{
+  "schema_version": "public-demo-1.0",
+  "evaluation_target": "synthetic simulator outputs; not completed-project outcomes",
+  "quantiles": [
+    0.1,
+    0.2,
+    0.30000000000000004,
+    0.4,
+    0.5,
+    0.6,
+    0.7000000000000001,
+    0.8,
+    0.9
+  ],
+  "selected_model": "Ridge_empirical_quantile",
+  "models": {
+    "validation_selected": "Ridge_empirical_quantile"
+  },
+  "splits": {
+    "test_id": {
+      "Validation_selected_model": {
+        "quantile_mae_days_by_level": [
+          0.30778166767414666,
+          0.24581164389570506,
+          0.20792412891824927,
+          0.21564002158089793,
+          0.233633356268089,
+          0.21211831625327254,
+          0.18644489734550582,
+          0.20504978721878686,
+          0.26483388376502914
+        ],
+        "mean_quantile_mae_days": 0.23102641143552027,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          0.1909716100286653,
+          0.276412500348533
+        ],
+        "mean_signed_quantile_error_days": -0.04620428257753889,
+        "pooled_coverage_by_level": [
+          0.1032,
+          0.19975,
+          0.2943,
+          0.3897,
+          0.4922,
+          0.5945,
+          0.6945,
+          0.79875,
+          0.89025
+        ],
+        "pooled_mean_absolute_coverage_error": 0.005472222222222241,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.022493750000000003,
+          0.03244597222222222
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.027161111111111115,
+        "per_project_mean_absolute_coverage_error_median": 0.021000000000000005,
+        "per_project_mean_absolute_coverage_error_p90": 0.04717777777777781,
+        "per_project_mean_absolute_coverage_error_max": 0.07577777777777776,
+        "deadline_probability": {
+          "mae": 0.02735165747771382,
+          "bias": 0.005872398774183276,
+          "points": 160,
+          "candidate_points": 160,
+          "unsupported_points": 0,
+          "supported_deadline_fraction": 1.0,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.021496565187069935,
+            0.03368165342507898
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            -0.00458310143169822,
+            0.014794991015899154
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          2,
+          4
+        ],
+        "observed_floor_range": [
+          4,
+          10
+        ]
+      },
+      "HGB_best_variant": {
+        "quantile_mae_days_by_level": [
+          0.24386255274312135,
+          0.24165145354765585,
+          0.21389558530708275,
+          0.23503343521233083,
+          0.19246938671024375,
+          0.21011898334358925,
+          0.2574195591936464,
+          0.24532854257890033,
+          0.34152657359988703
+        ],
+        "mean_quantile_mae_days": 0.2423673413596064,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          0.21451177186969217,
+          0.27527401618988406
+        ],
+        "mean_signed_quantile_error_days": -0.007893691794830815,
+        "pooled_coverage_by_level": [
+          0.0957,
+          0.20455,
+          0.29355,
+          0.3935,
+          0.49575,
+          0.5978,
+          0.70435,
+          0.8088,
+          0.9033
+        ],
+        "pooled_mean_absolute_coverage_error": 0.004966666666666655,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.025183194444444446,
+          0.032327777777777775
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.028466666666666668,
+        "per_project_mean_absolute_coverage_error_median": 0.028111111111111104,
+        "per_project_mean_absolute_coverage_error_p90": 0.037044444444444456,
+        "per_project_mean_absolute_coverage_error_max": 0.08000000000000002,
+        "deadline_probability": {
+          "mae": 0.02780318199912899,
+          "bias": 0.0008542125656217179,
+          "points": 160,
+          "candidate_points": 160,
+          "unsupported_points": 0,
+          "supported_deadline_fraction": 1.0,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.02359841091732807,
+            0.03243438188748414
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            -0.007425882567206428,
+            0.009611974189802041
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          2,
+          4
+        ],
+        "observed_floor_range": [
+          4,
+          10
+        ]
+      },
+      "HGB_sample_level_quantile": {
+        "quantile_mae_days_by_level": [
+          0.24386255274312135,
+          0.24165145354765585,
+          0.21389558530708275,
+          0.23503343521233083,
+          0.19246938671024375,
+          0.21011898334358925,
+          0.2574195591936464,
+          0.24532854257890033,
+          0.34152657359988703
+        ],
+        "mean_quantile_mae_days": 0.2423673413596064,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          0.214299590535401,
+          0.27424385316723676
+        ],
+        "mean_signed_quantile_error_days": -0.007893691794830815,
+        "pooled_coverage_by_level": [
+          0.0957,
+          0.20455,
+          0.29355,
+          0.3935,
+          0.49575,
+          0.5978,
+          0.70435,
+          0.8088,
+          0.9033
+        ],
+        "pooled_mean_absolute_coverage_error": 0.004966666666666655,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.025049444444444444,
+          0.03269486111111112
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.028466666666666668,
+        "per_project_mean_absolute_coverage_error_median": 0.028111111111111104,
+        "per_project_mean_absolute_coverage_error_p90": 0.037044444444444456,
+        "per_project_mean_absolute_coverage_error_max": 0.08000000000000002,
+        "deadline_probability": {
+          "mae": 0.02780318199912899,
+          "bias": 0.0008542125656217179,
+          "points": 160,
+          "candidate_points": 160,
+          "unsupported_points": 0,
+          "supported_deadline_fraction": 1.0,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.02352014564048993,
+            0.03230302595903543
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            -0.007974380530706687,
+            0.009364230414879817
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          2,
+          4
+        ],
+        "observed_floor_range": [
+          4,
+          10
+        ]
+      },
+      "HGB_squared_empirical_quantile": {
+        "quantile_mae_days_by_level": [
+          0.26200367247940476,
+          0.2815573841064172,
+          0.19395640941869435,
+          0.21802491236211186,
+          0.19267477549170203,
+          0.19874685532891068,
+          0.18616371210780186,
+          0.2402040074425626,
+          0.35845520716602125
+        ],
+        "mean_quantile_mae_days": 0.23686521510040295,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          0.21567759697171154,
+          0.26166731112015434
+        ],
+        "mean_signed_quantile_error_days": -0.045154537053413,
+        "pooled_coverage_by_level": [
+          0.10065,
+          0.2098,
+          0.296,
+          0.38925,
+          0.4896,
+          0.596,
+          0.6937,
+          0.7997,
+          0.8906
+        ],
+        "pooled_mean_absolute_coverage_error": 0.006177777777777814,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.024932916666666666,
+          0.03132819444444444
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.028077777777777778,
+        "per_project_mean_absolute_coverage_error_median": 0.029,
+        "per_project_mean_absolute_coverage_error_p90": 0.0398888888888889,
+        "per_project_mean_absolute_coverage_error_max": 0.060000000000000026,
+        "deadline_probability": {
+          "mae": 0.02684745210255237,
+          "bias": 0.004350025622468409,
+          "points": 160,
+          "candidate_points": 160,
+          "unsupported_points": 0,
+          "supported_deadline_fraction": 1.0,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.02357266422228709,
+            0.030512222874410935
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            -0.002679388752373318,
+            0.011353338922172256
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          2,
+          4
+        ],
+        "observed_floor_range": [
+          4,
+          10
+        ]
+      },
+      "Ridge_empirical_quantile": {
+        "quantile_mae_days_by_level": [
+          0.30778112968345683,
+          0.24581138194106983,
+          0.20792368302878117,
+          0.21563977531785666,
+          0.2336336300032258,
+          0.21211832424214663,
+          0.18644513541586322,
+          0.2050500176196806,
+          0.26483305573603955
+        ],
+        "mean_quantile_mae_days": 0.23102623699868005,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          0.19101330345853662,
+          0.2770176432440752
+        ],
+        "mean_signed_quantile_error_days": -0.04620424885201386,
+        "pooled_coverage_by_level": [
+          0.1032,
+          0.19975,
+          0.2943,
+          0.3897,
+          0.4922,
+          0.5945,
+          0.6945,
+          0.79875,
+          0.89025
+        ],
+        "pooled_mean_absolute_coverage_error": 0.005472222222222241,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.022232500000000002,
+          0.03202833333333333
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.027161111111111115,
+        "per_project_mean_absolute_coverage_error_median": 0.021000000000000005,
+        "per_project_mean_absolute_coverage_error_p90": 0.04717777777777781,
+        "per_project_mean_absolute_coverage_error_max": 0.07577777777777776,
+        "deadline_probability": {
+          "mae": 0.02735162925383195,
+          "bias": 0.005872384201477592,
+          "points": 160,
+          "candidate_points": 160,
+          "unsupported_points": 0,
+          "supported_deadline_fraction": 1.0,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.021536070252545583,
+            0.03334422023575492
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            -0.00464679191945366,
+            0.015349751944526606
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          2,
+          4
+        ],
+        "observed_floor_range": [
+          4,
+          10
+        ]
+      },
+      "KNN_1_neighbour_lookup": {
+        "quantile_mae_days_by_level": [
+          0.6884274706757625,
+          0.6501468014265687,
+          0.5926242177132366,
+          0.6128204417580052,
+          0.5268813407776379,
+          0.5771433426182565,
+          0.5881735910016695,
+          0.623613565561242,
+          0.7310570265664266
+        ],
+        "mean_quantile_mae_days": 0.6212097553443118,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          0.5368189769228706,
+          0.7105488155149813
+        ],
+        "mean_signed_quantile_error_days": -0.036072490051902564,
+        "pooled_coverage_by_level": [
+          0.10255,
+          0.2028,
+          0.2941,
+          0.3831,
+          0.4922,
+          0.5901,
+          0.6935,
+          0.80135,
+          0.89735
+        ],
+        "pooled_mean_absolute_coverage_error": 0.006261111111111128,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.06097125,
+          0.08352791666666667
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.07185,
+        "per_project_mean_absolute_coverage_error_median": 0.061111111111111116,
+        "per_project_mean_absolute_coverage_error_p90": 0.1149777777777778,
+        "per_project_mean_absolute_coverage_error_max": 0.16999999999999998,
+        "deadline_probability": {
+          "mae": 0.07648898469615086,
+          "bias": 0.006372470341357737,
+          "points": 153,
+          "candidate_points": 160,
+          "unsupported_points": 7,
+          "supported_deadline_fraction": 0.95625,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.06314414034038121,
+            0.09102183599157175
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            -0.019436669078316277,
+            0.03103388656025419
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          2,
+          4
+        ],
+        "observed_floor_range": [
+          4,
+          10
+        ]
+      },
+      "KNN_nearest_neighbour": {
+        "quantile_mae_days_by_level": [
+          0.3804429054090601,
+          0.3711208950395653,
+          0.36751092684766923,
+          0.35117504621778295,
+          0.35511387245057213,
+          0.4067909122339666,
+          0.4370278045758271,
+          0.49310643049219427,
+          0.516042520916935
+        ],
+        "mean_quantile_mae_days": 0.4087034793537303,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          0.3415197331784511,
+          0.47664863100008226
+        ],
+        "mean_signed_quantile_error_days": -0.058248909446722646,
+        "pooled_coverage_by_level": [
+          0.09465,
+          0.18975,
+          0.28865,
+          0.3898,
+          0.48945,
+          0.5968,
+          0.70205,
+          0.8009,
+          0.896
+        ],
+        "pooled_mean_absolute_coverage_error": 0.006427777777777762,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.03958805555555556,
+          0.055122222222222225
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.04708333333333333,
+        "per_project_mean_absolute_coverage_error_median": 0.03877777777777777,
+        "per_project_mean_absolute_coverage_error_p90": 0.07593333333333338,
+        "per_project_mean_absolute_coverage_error_max": 0.12400000000000001,
+        "deadline_probability": {
+          "mae": 0.04893273668911108,
+          "bias": 0.007625433486927256,
+          "points": 160,
+          "candidate_points": 160,
+          "unsupported_points": 0,
+          "supported_deadline_fraction": 1.0,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.03986938973488409,
+            0.05855606451523915
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            -0.009294061160213644,
+            0.023214600007398185
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          2,
+          4
+        ],
+        "observed_floor_range": [
+          4,
+          10
+        ]
+      },
+      "Calibrated_CPM": {
+        "quantile_mae_days_by_level": [
+          0.683231403206511,
+          0.6049466772812016,
+          0.5540711328599844,
+          0.5120159588215418,
+          0.49822111423399085,
+          0.49932865730088966,
+          0.5213475257214022,
+          0.5539288224356822,
+          0.599470530224538
+        ],
+        "mean_quantile_mae_days": 0.558506869120638,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          0.4698611818163389,
+          0.6413149635628772
+        ],
+        "mean_signed_quantile_error_days": -0.06539602778636999,
+        "pooled_coverage_by_level": [
+          0.0901,
+          0.1909,
+          0.2879,
+          0.39085,
+          0.4889,
+          0.5959,
+          0.6981,
+          0.8043,
+          0.90575
+        ],
+        "pooled_mean_absolute_coverage_error": 0.007488888888888904,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.04949791666666667,
+          0.06976930555555556
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.05918888888888889,
+        "per_project_mean_absolute_coverage_error_median": 0.048555555555555574,
+        "per_project_mean_absolute_coverage_error_p90": 0.10268888888888891,
+        "per_project_mean_absolute_coverage_error_max": 0.15555555555555556,
+        "deadline_probability": {
+          "mae": 0.06476588361327636,
+          "bias": 0.007560988414517527,
+          "points": 156,
+          "candidate_points": 160,
+          "unsupported_points": 4,
+          "supported_deadline_fraction": 0.975,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.054544097641561415,
+            0.07565638157837146
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            -0.012537613792650906,
+            0.030095809358778914
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          2,
+          4
+        ],
+        "observed_floor_range": [
+          4,
+          10
+        ]
+      },
+      "Deterministic_CPM": {
+        "quantile_mae_days_by_level": [
+          1.0522735595703125,
+          0.5738706588745117,
+          0.913387680053711,
+          1.5756396293640136,
+          2.253409481048584,
+          2.9201583862304688,
+          3.625791549682617,
+          4.457625102996826,
+          5.607956027984619
+        ],
+        "mean_quantile_mae_days": 2.5533457862006292,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          2.383517028755612,
+          2.7222949719429015
+        ],
+        "mean_signed_quantile_error_days": -2.2572145250108506,
+        "pooled_coverage_by_level": [
+          0.204,
+          0.204,
+          0.204,
+          0.204,
+          0.204,
+          0.204,
+          0.204,
+          0.204,
+          0.204
+        ],
+        "pooled_mean_absolute_coverage_error": 0.32000000000000006,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.3123134722222223,
+          0.3425340277777778
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.32731111111111116,
+        "per_project_mean_absolute_coverage_error_median": 0.33466666666666667,
+        "per_project_mean_absolute_coverage_error_p90": 0.3940000000000001,
+        "per_project_mean_absolute_coverage_error_max": 0.43000000000000005,
+        "deadline_probability": {
+          "mae": null,
+          "bias": null,
+          "points": 0,
+          "candidate_points": 160,
+          "unsupported_points": 160,
+          "supported_deadline_fraction": 0.0,
+          "projects": 0,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            null,
+            null
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            null,
+            null
+          ]
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          2,
+          4
+        ],
+        "observed_floor_range": [
+          4,
+          10
+        ]
+      }
+    },
+    "test_high_size": {
+      "Validation_selected_model": {
+        "quantile_mae_days_by_level": [
+          0.6285286131875351,
+          0.5138195764143998,
+          0.4502877539906486,
+          0.42532499638823557,
+          0.45234434749933444,
+          0.31880127169670336,
+          0.34098208170443234,
+          0.3263903814284944,
+          0.2559827340433518
+        ],
+        "mean_quantile_mae_days": 0.4124957507059039,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          0.35682223231133803,
+          0.4700034745356087
+        ],
+        "mean_signed_quantile_error_days": 0.3537046190949806,
+        "pooled_coverage_by_level": [
+          0.1541,
+          0.26055,
+          0.35845,
+          0.4581,
+          0.5648,
+          0.642,
+          0.7364,
+          0.8244,
+          0.8964
+        ],
+        "pooled_mean_absolute_coverage_error": 0.044711111111111104,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.04431069444444444,
+          0.05802319444444442
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.0515111111111111,
+        "per_project_mean_absolute_coverage_error_median": 0.04977777777777776,
+        "per_project_mean_absolute_coverage_error_p90": 0.08379999999999999,
+        "per_project_mean_absolute_coverage_error_max": 0.09511111111111109,
+        "deadline_probability": {
+          "mae": 0.05206300239287218,
+          "bias": -0.048080186203560395,
+          "points": 159,
+          "candidate_points": 160,
+          "unsupported_points": 1,
+          "supported_deadline_fraction": 0.99375,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.04388081773947571,
+            0.06108741908876071
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            -0.058189835512179384,
+            -0.03764913524115005
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          4,
+          4
+        ],
+        "observed_floor_range": [
+          9,
+          10
+        ]
+      },
+      "HGB_best_variant": {
+        "quantile_mae_days_by_level": [
+          0.30621594343665726,
+          0.3463616193326272,
+          0.3284554130845372,
+          0.339083508174412,
+          0.28984104941365685,
+          0.29007956102603283,
+          0.31786950963893845,
+          0.3086432462378733,
+          0.3552669996729355
+        ],
+        "mean_quantile_mae_days": 0.3202018722241856,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          0.2810270270002596,
+          0.3656139921695037
+        ],
+        "mean_signed_quantile_error_days": 0.06821139123337354,
+        "pooled_coverage_by_level": [
+          0.10485,
+          0.2298,
+          0.32555,
+          0.44005,
+          0.51885,
+          0.61465,
+          0.6709,
+          0.78645,
+          0.90125
+        ],
+        "pooled_mean_absolute_coverage_error": 0.019738888888888896,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.03435166666666667,
+          0.043677916666666664
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.03900555555555556,
+        "per_project_mean_absolute_coverage_error_median": 0.035777777777777776,
+        "per_project_mean_absolute_coverage_error_p90": 0.05808888888888892,
+        "per_project_mean_absolute_coverage_error_max": 0.08200000000000002,
+        "deadline_probability": {
+          "mae": 0.035714471141552157,
+          "bias": -0.012256953019597602,
+          "points": 160,
+          "candidate_points": 160,
+          "unsupported_points": 0,
+          "supported_deadline_fraction": 1.0,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.030620222884150727,
+            0.04114427272100861
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            -0.022533872509735473,
+            -0.001710418197276571
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          4,
+          4
+        ],
+        "observed_floor_range": [
+          9,
+          10
+        ]
+      },
+      "HGB_sample_level_quantile": {
+        "quantile_mae_days_by_level": [
+          0.30621594343665726,
+          0.3463616193326272,
+          0.3284554130845372,
+          0.339083508174412,
+          0.28984104941365685,
+          0.29007956102603283,
+          0.31786950963893845,
+          0.3086432462378733,
+          0.3552669996729355
+        ],
+        "mean_quantile_mae_days": 0.3202018722241856,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          0.2802662502218193,
+          0.36425059602313614
+        ],
+        "mean_signed_quantile_error_days": 0.06821139123337354,
+        "pooled_coverage_by_level": [
+          0.10485,
+          0.2298,
+          0.32555,
+          0.44005,
+          0.51885,
+          0.61465,
+          0.6709,
+          0.78645,
+          0.90125
+        ],
+        "pooled_mean_absolute_coverage_error": 0.019738888888888896,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.03436527777777778,
+          0.04396138888888889
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.03900555555555556,
+        "per_project_mean_absolute_coverage_error_median": 0.035777777777777776,
+        "per_project_mean_absolute_coverage_error_p90": 0.05808888888888892,
+        "per_project_mean_absolute_coverage_error_max": 0.08200000000000002,
+        "deadline_probability": {
+          "mae": 0.035714471141552157,
+          "bias": -0.012256953019597602,
+          "points": 160,
+          "candidate_points": 160,
+          "unsupported_points": 0,
+          "supported_deadline_fraction": 1.0,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.030322712740546414,
+            0.04082008706389716
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            -0.022635682140612224,
+            -0.0013095914622424573
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          4,
+          4
+        ],
+        "observed_floor_range": [
+          9,
+          10
+        ]
+      },
+      "HGB_squared_empirical_quantile": {
+        "quantile_mae_days_by_level": [
+          0.28533787483116607,
+          0.3011847455510912,
+          0.3061932469811278,
+          0.3056613687843933,
+          0.2934318441733959,
+          0.20132757919777475,
+          0.34479438793122963,
+          0.29954489711576626,
+          0.36623334511381633
+        ],
+        "mean_quantile_mae_days": 0.3004121432977513,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          0.2614925641413615,
+          0.34537919331502426
+        ],
+        "mean_signed_quantile_error_days": -0.002346006823517123,
+        "pooled_coverage_by_level": [
+          0.10275,
+          0.2163,
+          0.3295,
+          0.42895,
+          0.52835,
+          0.59605,
+          0.6657,
+          0.77625,
+          0.88215
+        ],
+        "pooled_mean_absolute_coverage_error": 0.020633333333333344,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.03207694444444445,
+          0.041273333333333335
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.03663333333333334,
+        "per_project_mean_absolute_coverage_error_median": 0.036,
+        "per_project_mean_absolute_coverage_error_p90": 0.055400000000000005,
+        "per_project_mean_absolute_coverage_error_max": 0.07688888888888891,
+        "deadline_probability": {
+          "mae": 0.03244962362965574,
+          "bias": -0.0022788861177931866,
+          "points": 160,
+          "candidate_points": 160,
+          "unsupported_points": 0,
+          "supported_deadline_fraction": 1.0,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.027082577799697714,
+            0.03824014547386495
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            -0.012409635283900525,
+            0.007506182157901303
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          4,
+          4
+        ],
+        "observed_floor_range": [
+          9,
+          10
+        ]
+      },
+      "Ridge_empirical_quantile": {
+        "quantile_mae_days_by_level": [
+          0.628528774410529,
+          0.5138198622877213,
+          0.45028696378360566,
+          0.4253253911305933,
+          0.4523438302725594,
+          0.31880123408540156,
+          0.34098215189078473,
+          0.3263904943537909,
+          0.25598229145830376
+        ],
+        "mean_quantile_mae_days": 0.4124956659636989,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          0.359504971319542,
+          0.4648285544162016
+        ],
+        "mean_signed_quantile_error_days": 0.3537046430720971,
+        "pooled_coverage_by_level": [
+          0.1541,
+          0.26055,
+          0.35845,
+          0.4581,
+          0.5648,
+          0.642,
+          0.7364,
+          0.8244,
+          0.8964
+        ],
+        "pooled_mean_absolute_coverage_error": 0.044711111111111104,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.04371402777777777,
+          0.05826249999999999
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.0515111111111111,
+        "per_project_mean_absolute_coverage_error_median": 0.04977777777777776,
+        "per_project_mean_absolute_coverage_error_p90": 0.08379999999999999,
+        "per_project_mean_absolute_coverage_error_max": 0.09511111111111109,
+        "deadline_probability": {
+          "mae": 0.05206296241343498,
+          "bias": -0.048080160769304506,
+          "points": 159,
+          "candidate_points": 160,
+          "unsupported_points": 1,
+          "supported_deadline_fraction": 0.99375,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.04397586530851796,
+            0.06068758419710505
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            -0.0580486438351871,
+            -0.03805020847404434
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          4,
+          4
+        ],
+        "observed_floor_range": [
+          9,
+          10
+        ]
+      },
+      "KNN_1_neighbour_lookup": {
+        "quantile_mae_days_by_level": [
+          0.7150532835727101,
+          0.634559836794425,
+          0.6250389322047154,
+          0.5774252000305934,
+          0.579006751853591,
+          0.6164982739842102,
+          0.6142498431251104,
+          0.7641099873425972,
+          0.7242594671352768
+        ],
+        "mean_quantile_mae_days": 0.6500223973381367,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          0.5401818504301859,
+          0.7693754167900329
+        ],
+        "mean_signed_quantile_error_days": 0.09270000842664851,
+        "pooled_coverage_by_level": [
+          0.11195,
+          0.22575,
+          0.34025,
+          0.421,
+          0.5234,
+          0.5906,
+          0.6939,
+          0.79365,
+          0.89655
+        ],
+        "pooled_mean_absolute_coverage_error": 0.016405555555555566,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.06094791666666666,
+          0.08732374999999999
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.07337222222222221,
+        "per_project_mean_absolute_coverage_error_median": 0.05933333333333332,
+        "per_project_mean_absolute_coverage_error_p90": 0.1251333333333333,
+        "per_project_mean_absolute_coverage_error_max": 0.19511111111111112,
+        "deadline_probability": {
+          "mae": 0.0774096845795978,
+          "bias": -0.009245639057722679,
+          "points": 154,
+          "candidate_points": 160,
+          "unsupported_points": 6,
+          "supported_deadline_fraction": 0.9625,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.060926219406709205,
+            0.0974136465937349
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            -0.03755785125754928,
+            0.020529434017857822
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          4,
+          4
+        ],
+        "observed_floor_range": [
+          9,
+          10
+        ]
+      },
+      "KNN_nearest_neighbour": {
+        "quantile_mae_days_by_level": [
+          0.3570582025034218,
+          0.3377290484005965,
+          0.36589732133101266,
+          0.3614265602917996,
+          0.33489824687268205,
+          0.3706413785009882,
+          0.44125950323658464,
+          0.48527102257548993,
+          0.5703989736431778
+        ],
+        "mean_quantile_mae_days": 0.40273113970619484,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          0.33300128506141696,
+          0.48339233866172787
+        ],
+        "mean_signed_quantile_error_days": -0.01944589443416434,
+        "pooled_coverage_by_level": [
+          0.0982,
+          0.2051,
+          0.30745,
+          0.3978,
+          0.49945,
+          0.5871,
+          0.6946,
+          0.8009,
+          0.8945
+        ],
+        "pooled_mean_absolute_coverage_error": 0.004644444444444449,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.039410972222222215,
+          0.055325277777777786
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.047099999999999996,
+        "per_project_mean_absolute_coverage_error_median": 0.03922222222222224,
+        "per_project_mean_absolute_coverage_error_p90": 0.07915555555555555,
+        "per_project_mean_absolute_coverage_error_max": 0.1286666666666667,
+        "deadline_probability": {
+          "mae": 0.04607191202451047,
+          "bias": 0.003635835727014707,
+          "points": 158,
+          "candidate_points": 160,
+          "unsupported_points": 2,
+          "supported_deadline_fraction": 0.9875,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.036119082085841,
+            0.056265636346766415
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            -0.01333627076837224,
+            0.02035665533054787
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          4,
+          4
+        ],
+        "observed_floor_range": [
+          9,
+          10
+        ]
+      },
+      "Calibrated_CPM": {
+        "quantile_mae_days_by_level": [
+          1.2985748997908955,
+          0.9736895469595683,
+          0.7623494432646112,
+          0.5925804619063987,
+          0.5185765749970075,
+          0.4756092545052404,
+          0.4722421603670691,
+          0.5452347812482164,
+          0.7092479417827333
+        ],
+        "mean_quantile_mae_days": 0.7053450072024157,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          0.6333138356227502,
+          0.7860644625571496
+        ],
+        "mean_signed_quantile_error_days": -0.4409434938079954,
+        "pooled_coverage_by_level": [
+          0.03665,
+          0.1132,
+          0.212,
+          0.32405,
+          0.43845,
+          0.56185,
+          0.6906,
+          0.81325,
+          0.91965
+        ],
+        "pooled_mean_absolute_coverage_error": 0.05067777777777779,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.06002166666666667,
+          0.07683152777777778
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.06782222222222221,
+        "per_project_mean_absolute_coverage_error_median": 0.06388888888888888,
+        "per_project_mean_absolute_coverage_error_p90": 0.09791111111111117,
+        "per_project_mean_absolute_coverage_error_max": 0.14200000000000002,
+        "deadline_probability": {
+          "mae": 0.0650539173682129,
+          "bias": 0.04514613087283781,
+          "points": 160,
+          "candidate_points": 160,
+          "unsupported_points": 0,
+          "supported_deadline_fraction": 1.0,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.05708516646546266,
+            0.0742667970410187
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            0.03161160840892804,
+            0.0595617801935529
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          4,
+          4
+        ],
+        "observed_floor_range": [
+          9,
+          10
+        ]
+      },
+      "Deterministic_CPM": {
+        "quantile_mae_days_by_level": [
+          0.4214986801147461,
+          0.8258992195129394,
+          1.673410987854004,
+          2.420657825469971,
+          3.1309048652648928,
+          3.846907615661621,
+          4.596018314361572,
+          5.484788608551026,
+          6.696959590911865
+        ],
+        "mean_quantile_mae_days": 3.233005078633626,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          3.1048437892066105,
+          3.3637971716456945
+        ],
+        "mean_signed_quantile_error_days": -3.1503238677978516,
+        "pooled_coverage_by_level": [
+          0.1248,
+          0.1248,
+          0.1248,
+          0.1248,
+          0.1248,
+          0.1248,
+          0.1248,
+          0.1248,
+          0.1248
+        ],
+        "pooled_mean_absolute_coverage_error": 0.3807111111111111,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.37397555555555556,
+          0.389425
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.3815333333333334,
+        "per_project_mean_absolute_coverage_error_median": 0.37977777777777777,
+        "per_project_mean_absolute_coverage_error_p90": 0.41400000000000003,
+        "per_project_mean_absolute_coverage_error_max": 0.446,
+        "deadline_probability": {
+          "mae": null,
+          "bias": null,
+          "points": 0,
+          "candidate_points": 160,
+          "unsupported_points": 160,
+          "supported_deadline_fraction": 0.0,
+          "projects": 0,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            null,
+            null
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            null,
+            null
+          ]
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          4,
+          4
+        ],
+        "observed_floor_range": [
+          9,
+          10
+        ]
+      }
+    },
+    "test_ood_range": {
+      "Validation_selected_model": {
+        "quantile_mae_days_by_level": [
+          0.38139124501466215,
+          0.3223874624504529,
+          0.29431555984908064,
+          0.26474832869987336,
+          0.2455203837126982,
+          0.2959430003917939,
+          0.2944406421361977,
+          0.311298406836875,
+          0.3449235609194913
+        ],
+        "mean_quantile_mae_days": 0.3061076211123473,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          0.24869897587845552,
+          0.37043563993697176
+        ],
+        "mean_signed_quantile_error_days": 0.12706567199714655,
+        "pooled_coverage_by_level": [
+          0.1145,
+          0.21765,
+          0.3203,
+          0.4054,
+          0.4949,
+          0.61095,
+          0.7085,
+          0.7822,
+          0.90475
+        ],
+        "pooled_mean_absolute_coverage_error": 0.011661111111111101,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.023355555555555556,
+          0.03292236111111111
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.027716666666666667,
+        "per_project_mean_absolute_coverage_error_median": 0.02411111111111111,
+        "per_project_mean_absolute_coverage_error_p90": 0.04837777777777776,
+        "per_project_mean_absolute_coverage_error_max": 0.08511111111111108,
+        "deadline_probability": {
+          "mae": 0.02305895293107741,
+          "bias": -0.005667275352900202,
+          "points": 160,
+          "candidate_points": 160,
+          "unsupported_points": 0,
+          "supported_deadline_fraction": 1.0,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.018847788572878842,
+            0.02796369346039037
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            -0.014079532888844956,
+            0.0028866028454471535
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          2,
+          4
+        ],
+        "observed_floor_range": [
+          3,
+          10
+        ]
+      },
+      "HGB_best_variant": {
+        "quantile_mae_days_by_level": [
+          0.40354128675955936,
+          0.44202687892593867,
+          0.6963657582468199,
+          0.9940816204988193,
+          1.2475262509739236,
+          1.4861363843087836,
+          1.6526588110509248,
+          1.8689532736400338,
+          2.109903045062256
+        ],
+        "mean_quantile_mae_days": 1.2112437010518955,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          1.1242689988743995,
+          1.3071217788950167
+        ],
+        "mean_signed_quantile_error_days": -1.160589317605477,
+        "pooled_coverage_by_level": [
+          0.10095,
+          0.1798,
+          0.24455,
+          0.30695,
+          0.37275,
+          0.44865,
+          0.54165,
+          0.63965,
+          0.76265
+        ],
+        "pooled_mean_absolute_coverage_error": 0.10047777777777779,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.0966654166666667,
+          0.11309861111111114
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.10488888888888889,
+        "per_project_mean_absolute_coverage_error_median": 0.10411111111111113,
+        "per_project_mean_absolute_coverage_error_p90": 0.1427777777777778,
+        "per_project_mean_absolute_coverage_error_max": 0.16022222222222224,
+        "deadline_probability": {
+          "mae": 0.11345279357175937,
+          "bias": 0.1108992737354277,
+          "points": 132,
+          "candidate_points": 160,
+          "unsupported_points": 28,
+          "supported_deadline_fraction": 0.825,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.1028619117916333,
+            0.12443782986775694
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            0.09987249859309058,
+            0.12221255673733489
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          2,
+          4
+        ],
+        "observed_floor_range": [
+          3,
+          10
+        ]
+      },
+      "HGB_sample_level_quantile": {
+        "quantile_mae_days_by_level": [
+          0.40354128675955936,
+          0.44202687892593867,
+          0.6963657582468199,
+          0.9940816204988193,
+          1.2475262509739236,
+          1.4861363843087836,
+          1.6526588110509248,
+          1.8689532736400338,
+          2.109903045062256
+        ],
+        "mean_quantile_mae_days": 1.2112437010518955,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          1.1288629830832233,
+          1.3009438988613815
+        ],
+        "mean_signed_quantile_error_days": -1.160589317605477,
+        "pooled_coverage_by_level": [
+          0.10095,
+          0.1798,
+          0.24455,
+          0.30695,
+          0.37275,
+          0.44865,
+          0.54165,
+          0.63965,
+          0.76265
+        ],
+        "pooled_mean_absolute_coverage_error": 0.10047777777777779,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.09674305555555558,
+          0.11311861111111113
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.10488888888888889,
+        "per_project_mean_absolute_coverage_error_median": 0.10411111111111113,
+        "per_project_mean_absolute_coverage_error_p90": 0.1427777777777778,
+        "per_project_mean_absolute_coverage_error_max": 0.16022222222222224,
+        "deadline_probability": {
+          "mae": 0.11345279357175937,
+          "bias": 0.1108992737354277,
+          "points": 132,
+          "candidate_points": 160,
+          "unsupported_points": 28,
+          "supported_deadline_fraction": 0.825,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.1032562147318425,
+            0.12371421116021475
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            0.1003412562235656,
+            0.12198042997984829
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          2,
+          4
+        ],
+        "observed_floor_range": [
+          3,
+          10
+        ]
+      },
+      "HGB_squared_empirical_quantile": {
+        "quantile_mae_days_by_level": [
+          0.4591361658744935,
+          0.6285727529972545,
+          0.6860135086050967,
+          0.9685296791651469,
+          1.2757678591169008,
+          1.2749483749146837,
+          1.6171800568947527,
+          1.8692105461737234,
+          2.247919577056751
+        ],
+        "mean_quantile_mae_days": 1.225253168977645,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          1.1392561955997562,
+          1.304372564537024
+        ],
+        "mean_signed_quantile_error_days": -1.1917437768373087,
+        "pooled_coverage_by_level": [
+          0.093,
+          0.1627,
+          0.24475,
+          0.309,
+          0.37065,
+          0.47215,
+          0.5452,
+          0.64005,
+          0.753
+        ],
+        "pooled_mean_absolute_coverage_error": 0.10105555555555558,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.09550986111111114,
+          0.11213972222222224
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.1039666666666667,
+        "per_project_mean_absolute_coverage_error_median": 0.1018888888888889,
+        "per_project_mean_absolute_coverage_error_p90": 0.13760000000000003,
+        "per_project_mean_absolute_coverage_error_max": 0.15755555555555556,
+        "deadline_probability": {
+          "mae": 0.11344752465831527,
+          "bias": 0.11255067935803971,
+          "points": 126,
+          "candidate_points": 160,
+          "unsupported_points": 34,
+          "supported_deadline_fraction": 0.7875,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.10563616360966438,
+            0.12172483657182878
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            0.10287013802446163,
+            0.1221476854845552
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          2,
+          4
+        ],
+        "observed_floor_range": [
+          3,
+          10
+        ]
+      },
+      "Ridge_empirical_quantile": {
+        "quantile_mae_days_by_level": [
+          0.38139142356490086,
+          0.3223870628473378,
+          0.29431515398346164,
+          0.264748439813269,
+          0.2455208166703585,
+          0.295943303216086,
+          0.2944401666291185,
+          0.3112979061364797,
+          0.34492428648330814
+        ],
+        "mean_quantile_mae_days": 0.30610761770492445,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          0.2488371013300374,
+          0.3638999758368484
+        ],
+        "mean_signed_quantile_error_days": 0.1270656748619356,
+        "pooled_coverage_by_level": [
+          0.1145,
+          0.21765,
+          0.3203,
+          0.4054,
+          0.4949,
+          0.61095,
+          0.7085,
+          0.7822,
+          0.90475
+        ],
+        "pooled_mean_absolute_coverage_error": 0.011661111111111101,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.023388472222222224,
+          0.032979722222222216
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.027716666666666667,
+        "per_project_mean_absolute_coverage_error_median": 0.02411111111111111,
+        "per_project_mean_absolute_coverage_error_p90": 0.04837777777777776,
+        "per_project_mean_absolute_coverage_error_max": 0.08511111111111108,
+        "deadline_probability": {
+          "mae": 0.02305894594129369,
+          "bias": -0.00566728086272302,
+          "points": 160,
+          "candidate_points": 160,
+          "unsupported_points": 0,
+          "supported_deadline_fraction": 1.0,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.018270483013639642,
+            0.027617416685610796
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            -0.01304376181686092,
+            0.001915292549922514
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          2,
+          4
+        ],
+        "observed_floor_range": [
+          3,
+          10
+        ]
+      },
+      "KNN_1_neighbour_lookup": {
+        "quantile_mae_days_by_level": [
+          0.7630003128345247,
+          0.8212492040848838,
+          0.717754403776712,
+          1.0485481500911424,
+          1.1537877091150803,
+          1.410773516537858,
+          1.7024441767409755,
+          2.104951553880871,
+          2.4436529539867196
+        ],
+        "mean_quantile_mae_days": 1.351795775672085,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          1.1680577159268153,
+          1.5565260382333648
+        ],
+        "mean_signed_quantile_error_days": -1.1941330678457531,
+        "pooled_coverage_by_level": [
+          0.11095,
+          0.1788,
+          0.2499,
+          0.30195,
+          0.3832,
+          0.4564,
+          0.536,
+          0.6156,
+          0.73305
+        ],
+        "pooled_mean_absolute_coverage_error": 0.1062277777777778,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.09800097222222225,
+          0.1335888888888889
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.11580555555555558,
+        "per_project_mean_absolute_coverage_error_median": 0.10866666666666669,
+        "per_project_mean_absolute_coverage_error_p90": 0.1978666666666667,
+        "per_project_mean_absolute_coverage_error_max": 0.21600000000000003,
+        "deadline_probability": {
+          "mae": 0.12662634043470136,
+          "bias": 0.11667779803126943,
+          "points": 129,
+          "candidate_points": 160,
+          "unsupported_points": 31,
+          "supported_deadline_fraction": 0.80625,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.10319445998281594,
+            0.15005935777692997
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            0.08854696191205831,
+            0.14075502955435723
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          2,
+          4
+        ],
+        "observed_floor_range": [
+          3,
+          10
+        ]
+      },
+      "KNN_nearest_neighbour": {
+        "quantile_mae_days_by_level": [
+          0.4164474939006098,
+          0.4981827109042579,
+          0.6944234351156418,
+          1.0215410948675987,
+          1.2505042002360065,
+          1.523181277540354,
+          1.841573307553226,
+          2.227753104256476,
+          2.6683757948114772
+        ],
+        "mean_quantile_mae_days": 1.3491091576872942,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          1.2187284442986421,
+          1.4924339604699663
+        ],
+        "mean_signed_quantile_error_days": -1.2600055694295489,
+        "pooled_coverage_by_level": [
+          0.1111,
+          0.18195,
+          0.24525,
+          0.3019,
+          0.3714,
+          0.4437,
+          0.52145,
+          0.60305,
+          0.7183
+        ],
+        "pooled_mean_absolute_coverage_error": 0.11378888888888891,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.10410833333333333,
+          0.13002972222222223
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.11792222222222223,
+        "per_project_mean_absolute_coverage_error_median": 0.11588888888888892,
+        "per_project_mean_absolute_coverage_error_p90": 0.17168888888888892,
+        "per_project_mean_absolute_coverage_error_max": 0.19911111111111113,
+        "deadline_probability": {
+          "mae": 0.12878916641364974,
+          "bias": 0.12462856545271643,
+          "points": 126,
+          "candidate_points": 160,
+          "unsupported_points": 34,
+          "supported_deadline_fraction": 0.7875,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.11016954398619999,
+            0.14727582337333084
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            0.10559267595576419,
+            0.14452152418148717
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          2,
+          4
+        ],
+        "observed_floor_range": [
+          3,
+          10
+        ]
+      },
+      "Calibrated_CPM": {
+        "quantile_mae_days_by_level": [
+          0.7251976266153488,
+          0.9236650119703336,
+          1.1505484434241944,
+          1.4086065136088295,
+          1.6828456513735048,
+          1.966879697353086,
+          2.275356589447458,
+          2.5975839254381357,
+          3.0419182374143174
+        ],
+        "mean_quantile_mae_days": 1.7525112996272452,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          1.5561246322830058,
+          1.93179744533284
+        ],
+        "mean_signed_quantile_error_days": -1.6914432233805514,
+        "pooled_coverage_by_level": [
+          0.0894,
+          0.15145,
+          0.21345,
+          0.27375,
+          0.33315,
+          0.4019,
+          0.4749,
+          0.56595,
+          0.68275
+        ],
+        "pooled_mean_absolute_coverage_error": 0.14592222222222226,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.13367819444444445,
+          0.16763486111111114
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.15094444444444446,
+        "per_project_mean_absolute_coverage_error_median": 0.1558888888888889,
+        "per_project_mean_absolute_coverage_error_p90": 0.21900000000000003,
+        "per_project_mean_absolute_coverage_error_max": 0.24422222222222226,
+        "deadline_probability": {
+          "mae": 0.17246146496249973,
+          "bias": 0.16905130081330783,
+          "points": 117,
+          "candidate_points": 160,
+          "unsupported_points": 43,
+          "supported_deadline_fraction": 0.73125,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.14830484524050797,
+            0.19572333840409015
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            0.14385540032396352,
+            0.19249130351100813
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          2,
+          4
+        ],
+        "observed_floor_range": [
+          3,
+          10
+        ]
+      },
+      "Deterministic_CPM": {
+        "quantile_mae_days_by_level": [
+          1.039300012588501,
+          0.850964879989624,
+          1.8686891555786134,
+          2.935096836090088,
+          3.930413913726807,
+          4.95599594116211,
+          6.054442310333252,
+          7.302217102050781,
+          9.003055095672607
+        ],
+        "mean_quantile_mae_days": 4.215575027465821,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          4.013215451902814,
+          4.418327934477065
+        ],
+        "mean_signed_quantile_error_days": -3.970309691958957,
+        "pooled_coverage_by_level": [
+          0.1586,
+          0.1586,
+          0.1586,
+          0.1586,
+          0.1586,
+          0.1586,
+          0.1586,
+          0.1586,
+          0.1586
+        ],
+        "pooled_mean_absolute_coverage_error": 0.35442222222222225,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.34422625,
+          0.36844583333333336
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.35664444444444443,
+        "per_project_mean_absolute_coverage_error_median": 0.3642222222222222,
+        "per_project_mean_absolute_coverage_error_p90": 0.40640000000000004,
+        "per_project_mean_absolute_coverage_error_max": 0.4240000000000001,
+        "deadline_probability": {
+          "mae": null,
+          "bias": null,
+          "points": 0,
+          "candidate_points": 160,
+          "unsupported_points": 160,
+          "supported_deadline_fraction": 0.0,
+          "projects": 0,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            null,
+            null
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            null,
+            null
+          ]
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          2,
+          4
+        ],
+        "observed_floor_range": [
+          3,
+          10
+        ]
+      }
+    },
+    "test_combined": {
+      "Validation_selected_model": {
+        "quantile_mae_days_by_level": [
+          0.43903427188962707,
+          0.4127902122028434,
+          0.43086716917084933,
+          0.34522494056470326,
+          0.3325787027959068,
+          0.47021125474375725,
+          0.45892041513789295,
+          0.265849002144963,
+          0.43531902416765844
+        ],
+        "mean_quantile_mae_days": 0.3989772214242446,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          0.33158991325092707,
+          0.4669400059078937
+        ],
+        "mean_signed_quantile_error_days": 0.37073625159327933,
+        "pooled_coverage_by_level": [
+          0.12185,
+          0.22825,
+          0.33845,
+          0.43315,
+          0.53225,
+          0.64715,
+          0.7407,
+          0.80685,
+          0.9168
+        ],
+        "pooled_mean_absolute_coverage_error": 0.02949444444444441,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.029348888888888876,
+          0.03974472222222221
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.03437222222222221,
+        "per_project_mean_absolute_coverage_error_median": 0.03455555555555555,
+        "per_project_mean_absolute_coverage_error_p90": 0.054266666666666664,
+        "per_project_mean_absolute_coverage_error_max": 0.07999999999999999,
+        "deadline_probability": {
+          "mae": 0.029808265403624006,
+          "bias": -0.027161186917075995,
+          "points": 160,
+          "candidate_points": 160,
+          "unsupported_points": 0,
+          "supported_deadline_fraction": 1.0,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.02488280920607723,
+            0.03551505234727816
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            -0.032973226493972274,
+            -0.021107937189892064
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          4,
+          4
+        ],
+        "observed_floor_range": [
+          9,
+          10
+        ]
+      },
+      "HGB_best_variant": {
+        "quantile_mae_days_by_level": [
+          0.942085770767666,
+          0.7557366585356717,
+          0.9060180779114704,
+          1.133918938054683,
+          1.4275020712102113,
+          1.6106729051529403,
+          2.4694830052928936,
+          2.518229215783415,
+          2.7790394343621605
+        ],
+        "mean_quantile_mae_days": 1.6158540085634567,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          1.5121218433792523,
+          1.7216253011485754
+        ],
+        "mean_signed_quantile_error_days": -1.6141446958122765,
+        "pooled_coverage_by_level": [
+          0.06445,
+          0.14965,
+          0.22525,
+          0.29565,
+          0.3648,
+          0.44715,
+          0.4736,
+          0.59585,
+          0.7286
+        ],
+        "pooled_mean_absolute_coverage_error": 0.12833333333333335,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.1199876388888889,
+          0.13788958333333334
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.12833333333333335,
+        "per_project_mean_absolute_coverage_error_median": 0.13144444444444447,
+        "per_project_mean_absolute_coverage_error_p90": 0.1585555555555556,
+        "per_project_mean_absolute_coverage_error_max": 0.1988888888888889,
+        "deadline_probability": {
+          "mae": 0.14027048977603504,
+          "bias": 0.14008630379576376,
+          "points": 120,
+          "candidate_points": 160,
+          "unsupported_points": 40,
+          "supported_deadline_fraction": 0.75,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.13049109483705343,
+            0.14987052818822863
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            0.12998436991852275,
+            0.1500524429823741
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          4,
+          4
+        ],
+        "observed_floor_range": [
+          9,
+          10
+        ]
+      },
+      "HGB_sample_level_quantile": {
+        "quantile_mae_days_by_level": [
+          0.942085770767666,
+          0.7557366585356717,
+          0.9060180779114704,
+          1.133918938054683,
+          1.4275020712102113,
+          1.6106729051529403,
+          2.4694830052928936,
+          2.518229215783415,
+          2.7790394343621605
+        ],
+        "mean_quantile_mae_days": 1.6158540085634567,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          1.5025570616183213,
+          1.7136577121426642
+        ],
+        "mean_signed_quantile_error_days": -1.6141446958122765,
+        "pooled_coverage_by_level": [
+          0.06445,
+          0.14965,
+          0.22525,
+          0.29565,
+          0.3648,
+          0.44715,
+          0.4736,
+          0.59585,
+          0.7286
+        ],
+        "pooled_mean_absolute_coverage_error": 0.12833333333333335,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.11923833333333334,
+          0.1378343055555556
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.12833333333333335,
+        "per_project_mean_absolute_coverage_error_median": 0.13144444444444447,
+        "per_project_mean_absolute_coverage_error_p90": 0.1585555555555556,
+        "per_project_mean_absolute_coverage_error_max": 0.1988888888888889,
+        "deadline_probability": {
+          "mae": 0.14027048977603504,
+          "bias": 0.14008630379576376,
+          "points": 120,
+          "candidate_points": 160,
+          "unsupported_points": 40,
+          "supported_deadline_fraction": 0.75,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.13045425821961154,
+            0.15014567442042567
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            0.13034997095580686,
+            0.14980960807751006
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          4,
+          4
+        ],
+        "observed_floor_range": [
+          9,
+          10
+        ]
+      },
+      "HGB_squared_empirical_quantile": {
+        "quantile_mae_days_by_level": [
+          0.7215201151588309,
+          0.9100150478364389,
+          0.936791875202454,
+          1.0995828733306914,
+          1.3753850364909501,
+          1.8464994460625754,
+          2.4980672133087247,
+          2.3335840966446018,
+          2.8040311293588616
+        ],
+        "mean_quantile_mae_days": 1.6139418703771253,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          1.5002867718986639,
+          1.717281764661795
+        ],
+        "mean_signed_quantile_error_days": -1.6124060857253526,
+        "pooled_coverage_by_level": [
+          0.0715,
+          0.1417,
+          0.2237,
+          0.2991,
+          0.36965,
+          0.4253,
+          0.47,
+          0.61385,
+          0.72795
+        ],
+        "pooled_mean_absolute_coverage_error": 0.12858333333333338,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.12012152777777779,
+          0.13804055555555558
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.1286277777777778,
+        "per_project_mean_absolute_coverage_error_median": 0.131,
+        "per_project_mean_absolute_coverage_error_p90": 0.15804444444444443,
+        "per_project_mean_absolute_coverage_error_max": 0.20533333333333334,
+        "deadline_probability": {
+          "mae": 0.14282441930724504,
+          "bias": 0.14282441930724504,
+          "points": 121,
+          "candidate_points": 160,
+          "unsupported_points": 39,
+          "supported_deadline_fraction": 0.75625,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.13128958982868244,
+            0.15401639751774984
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            0.13228630558148105,
+            0.1546638663937378
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          4,
+          4
+        ],
+        "observed_floor_range": [
+          9,
+          10
+        ]
+      },
+      "Ridge_empirical_quantile": {
+        "quantile_mae_days_by_level": [
+          0.43903397594442595,
+          0.4127907466868578,
+          0.43086705611817705,
+          0.34522466877269836,
+          0.33257866717821116,
+          0.47021113217003857,
+          0.4589201850505901,
+          0.26584921937713946,
+          0.43531891318034466
+        ],
+        "mean_quantile_mae_days": 0.3989771738309426,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          0.3366104949296916,
+          0.45931251397893136
+        ],
+        "mean_signed_quantile_error_days": 0.37073620138918006,
+        "pooled_coverage_by_level": [
+          0.12185,
+          0.22825,
+          0.33845,
+          0.43315,
+          0.53225,
+          0.64715,
+          0.7407,
+          0.80685,
+          0.9168
+        ],
+        "pooled_mean_absolute_coverage_error": 0.02949444444444441,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.029188055555555543,
+          0.03998930555555555
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.03437222222222221,
+        "per_project_mean_absolute_coverage_error_median": 0.03455555555555555,
+        "per_project_mean_absolute_coverage_error_p90": 0.054266666666666664,
+        "per_project_mean_absolute_coverage_error_max": 0.07999999999999999,
+        "deadline_probability": {
+          "mae": 0.029808252120507295,
+          "bias": -0.02716117677172165,
+          "points": 160,
+          "candidate_points": 160,
+          "unsupported_points": 0,
+          "supported_deadline_fraction": 1.0,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.024489257812647897,
+            0.03516721312577363
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            -0.03354094699740867,
+            -0.021473071290937253
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          4,
+          4
+        ],
+        "observed_floor_range": [
+          9,
+          10
+        ]
+      },
+      "KNN_1_neighbour_lookup": {
+        "quantile_mae_days_by_level": [
+          0.6920484253898657,
+          1.0633912073399774,
+          1.2281854488669777,
+          1.6002247422590539,
+          1.7226409926795854,
+          2.1134576323502987,
+          2.320568348631773,
+          2.7619869888856057,
+          2.897989513490873
+        ],
+        "mean_quantile_mae_days": 1.8222770333215565,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          1.6431949790549203,
+          2.0021026163582833
+        ],
+        "mean_signed_quantile_error_days": -1.7900538949048888,
+        "pooled_coverage_by_level": [
+          0.0865,
+          0.1366,
+          0.20285,
+          0.2562,
+          0.33605,
+          0.40025,
+          0.4875,
+          0.57245,
+          0.72075
+        ],
+        "pooled_mean_absolute_coverage_error": 0.14453888888888888,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.13313638888888893,
+          0.15917444444444442
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.14665000000000003,
+        "per_project_mean_absolute_coverage_error_median": 0.14744444444444446,
+        "per_project_mean_absolute_coverage_error_p90": 0.20424444444444445,
+        "per_project_mean_absolute_coverage_error_max": 0.2208888888888889,
+        "deadline_probability": {
+          "mae": 0.17122857798015198,
+          "bias": 0.17066932333944068,
+          "points": 123,
+          "candidate_points": 160,
+          "unsupported_points": 37,
+          "supported_deadline_fraction": 0.76875,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.15198836835968396,
+            0.18854115152048426
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            0.1520853384290355,
+            0.19022906201482662
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          4,
+          4
+        ],
+        "observed_floor_range": [
+          9,
+          10
+        ]
+      },
+      "KNN_nearest_neighbour": {
+        "quantile_mae_days_by_level": [
+          0.50594328299401,
+          1.0093656537572282,
+          1.3724414513799315,
+          1.6846412455321367,
+          1.8670747988273058,
+          2.2033044546578107,
+          2.4749230275024425,
+          2.7726324071030652,
+          3.1570022967632165
+        ],
+        "mean_quantile_mae_days": 1.8941476242796829,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          1.7847427904090867,
+          2.0054875321901804
+        ],
+        "mean_signed_quantile_error_days": -1.886138713168165,
+        "pooled_coverage_by_level": [
+          0.08225,
+          0.13425,
+          0.19125,
+          0.24985,
+          0.3221,
+          0.39205,
+          0.4717,
+          0.5719,
+          0.6978
+        ],
+        "pooled_mean_absolute_coverage_error": 0.15409444444444448,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.1456990277777778,
+          0.16299055555555558
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.15435000000000004,
+        "per_project_mean_absolute_coverage_error_median": 0.14900000000000002,
+        "per_project_mean_absolute_coverage_error_p90": 0.18551111111111113,
+        "per_project_mean_absolute_coverage_error_max": 0.22911111111111115,
+        "deadline_probability": {
+          "mae": 0.18425017622478002,
+          "bias": 0.1841994319509683,
+          "points": 120,
+          "candidate_points": 160,
+          "unsupported_points": 40,
+          "supported_deadline_fraction": 0.75,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.17161920414567355,
+            0.19754867120252717
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            0.17148397606293939,
+            0.1968088765511544
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          4,
+          4
+        ],
+        "observed_floor_range": [
+          9,
+          10
+        ]
+      },
+      "Calibrated_CPM": {
+        "quantile_mae_days_by_level": [
+          1.7868860778017641,
+          2.000067198731287,
+          2.213647438486016,
+          2.3782307014662933,
+          2.563039393538432,
+          2.7476108871602567,
+          2.919974911231269,
+          3.1161191441281857,
+          3.4145452831602894
+        ],
+        "mean_quantile_mae_days": 2.5711245595226435,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          2.456656563474927,
+          2.6798228830044466
+        ],
+        "mean_signed_quantile_error_days": -2.571124559522644,
+        "pooled_coverage_by_level": [
+          0.0415,
+          0.08795,
+          0.1394,
+          0.1979,
+          0.2617,
+          0.3402,
+          0.42865,
+          0.53695,
+          0.6749
+        ],
+        "pooled_mean_absolute_coverage_error": 0.19898333333333337,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.1903605555555556,
+          0.20691250000000003
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.19898333333333335,
+        "per_project_mean_absolute_coverage_error_median": 0.19822222222222224,
+        "per_project_mean_absolute_coverage_error_p90": 0.22580000000000008,
+        "per_project_mean_absolute_coverage_error_max": 0.2677777777777778,
+        "deadline_probability": {
+          "mae": 0.23957517845790868,
+          "bias": 0.23957517845790868,
+          "points": 120,
+          "candidate_points": 160,
+          "unsupported_points": 40,
+          "supported_deadline_fraction": 0.75,
+          "projects": 40,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            0.2290198711598462,
+            0.24945762196769625
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            0.22913948511773624,
+            0.24960138165436727
+          ],
+          "deadline_reference": "independent high-simulation Monte Carlo P20/P40/P60/P80 knots"
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          4,
+          4
+        ],
+        "observed_floor_range": [
+          9,
+          10
+        ]
+      },
+      "Deterministic_CPM": {
+        "quantile_mae_days_by_level": [
+          0.3563243865966797,
+          1.8515946388244628,
+          3.128914642333984,
+          4.223389434814453,
+          5.253556442260742,
+          6.317823600769043,
+          7.433730411529541,
+          8.735352325439454,
+          10.534551620483398
+        ],
+        "mean_quantile_mae_days": 5.315026389227973,
+        "mean_quantile_mae_95pct_project_bootstrap_ci": [
+          5.192273624208238,
+          5.429183741675483
+        ],
+        "mean_signed_quantile_error_days": -5.293012025621202,
+        "pooled_coverage_by_level": [
+          0.0939,
+          0.0939,
+          0.0939,
+          0.0939,
+          0.0939,
+          0.0939,
+          0.0939,
+          0.0939,
+          0.0939
+        ],
+        "pooled_mean_absolute_coverage_error": 0.40610000000000007,
+        "mean_per_project_coverage_error_95pct_project_bootstrap_ci": [
+          0.40161583333333334,
+          0.41253944444444446
+        ],
+        "per_project_mean_absolute_coverage_error_mean": 0.4071777777777778,
+        "per_project_mean_absolute_coverage_error_median": 0.4080000000000001,
+        "per_project_mean_absolute_coverage_error_p90": 0.4320000000000001,
+        "per_project_mean_absolute_coverage_error_max": 0.446,
+        "deadline_probability": {
+          "mae": null,
+          "bias": null,
+          "points": 0,
+          "candidate_points": 160,
+          "unsupported_points": 160,
+          "supported_deadline_fraction": 0.0,
+          "projects": 0,
+          "mean_absolute_error_95pct_project_bootstrap_ci": [
+            null,
+            null
+          ],
+          "mean_bias_95pct_project_bootstrap_ci": [
+            null,
+            null
+          ]
+        },
+        "reference": "independent high-simulation Monte Carlo quantiles",
+        "test_projects": 40,
+        "unique_feature_vectors": 40,
+        "mc_test_simulations_per_project": 500,
+        "reference_simulations_per_project": 2000,
+        "observed_tower_range": [
+          4,
+          4
+        ],
+        "observed_floor_range": [
+          9,
+          10
+        ]
+      }
+    }
+  },
+  "monte_carlo_reference_noise": {
+    "test_id": {
+      "test_sample_quantile_vs_high_sim_reference_mae_days": 0.15693355666266537,
+      "per_project_mae_95pct_bootstrap_ci": [
+        0.138206620030933,
+        0.17784887507226727
+      ],
+      "test_simulations_per_project": 500,
+      "reference_simulations_per_project": 2000
+    },
+    "test_high_size": {
+      "test_sample_quantile_vs_high_sim_reference_mae_days": 0.1421194267272947,
+      "per_project_mae_95pct_bootstrap_ci": [
+        0.12309053635597213,
+        0.16162076581848964
+      ],
+      "test_simulations_per_project": 500,
+      "reference_simulations_per_project": 2000
+    },
+    "test_ood_range": {
+      "test_sample_quantile_vs_high_sim_reference_mae_days": 0.21992927127414283,
+      "per_project_mae_95pct_bootstrap_ci": [
+        0.1961431833373177,
+        0.24619667424095998
+      ],
+      "test_simulations_per_project": 500,
+      "reference_simulations_per_project": 2000
+    },
+    "test_combined": {
+      "test_sample_quantile_vs_high_sim_reference_mae_days": 0.235325535668267,
+      "per_project_mae_95pct_bootstrap_ci": [
+        0.2069738132688733,
+        0.2645166292455461
+      ],
+      "test_simulations_per_project": 500,
+      "reference_simulations_per_project": 2000
+    }
+  },
+  "baseline_definitions": {
+    "Deterministic_CPM": "All predicted quantiles equal deterministic CPM.",
+    "Calibrated_CPM": "CPM multiplied by global training-sample quantiles of log(T/CPM).",
+    "Ridge_empirical_quantile": "Standardised Ridge on per-project empirical quantile labels.",
+    "KNN_1_neighbour_lookup": "One nearest training record in standardised 36D feature space; fitted to per-project empirical quantile labels.",
+    "KNN_nearest_neighbour": "Five-neighbour distance-weighted regression on standardised 36D predictors and empirical quantile labels.",
+    "high_sim_reference": "Independent high-simulation Monte Carlo estimates used as a non-deployable reference, not a predictive model."
+  }
+}
